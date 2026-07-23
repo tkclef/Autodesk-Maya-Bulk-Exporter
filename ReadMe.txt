@@ -1,3 +1,9 @@
+Developer: Tkclef Theonel
+GitHub:    https://github.com/tkclef
+Email:     tkclefofficial@gmail.com
+Copyright (c) 2026 Tkclef Theonel. All rights reserved.
+
+
 Bulk Model Exporter - Maya Plug-in
 ===================================
 
@@ -39,7 +45,4 @@ Point the tool at the downloaded executable once in the UI's
 "FBX2glTF path" field - it's remembered after that.
 
 -----------------------------------
-Developer: Tkclef Theonel
-GitHub:    https://github.com/tkclef
-Email:     tkclefofficial@gmail.com
-Copyright (c) 2026 Tkclef Theonel. All rights reserved.
+
